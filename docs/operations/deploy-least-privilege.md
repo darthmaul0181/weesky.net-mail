@@ -54,6 +54,8 @@ cat > /etc/systemd/system/scotty.microservice-dev.service.d/account.conf <<'CONF
 [Service]
 User=scotty-dev
 Group=scotty-dev
+# .NET keeps the lock of the log files in ~/.dotnet: without a home, nothing is logged
+Environment=HOME=/var/lib/scotty.microservice-dev
 # Its own keys, instead of the ones prod uses
 StateDirectory=
 StateDirectory=scotty.microservice-dev
@@ -101,6 +103,8 @@ cat > /etc/systemd/system/scotty.microservice.service.d/account.conf <<'CONF'
 [Service]
 User=scotty
 Group=scotty
+# .NET keeps the lock of the log files in ~/.dotnet: without a home, nothing is logged
+Environment=HOME=/var/lib/scotty.microservice
 LogsDirectory=
 LogsDirectory=scotty.microservice
 LogsDirectoryMode=0750
