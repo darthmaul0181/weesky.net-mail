@@ -38,6 +38,8 @@ knowing before you start:
   deployments that held contacts before the vCard model existed.
 - [`operations/docker-image-release.md`](operations/docker-image-release.md) — for the repository's
   owner, in French: how a Docker image is built as a candidate, tested, then published.
+- [`operations/deploy-least-privilege.md`](operations/deploy-least-privilege.md) — one-off, in
+  French: run the service and the deployments of the owner's server without root.
 
 ## Known issues
 
