@@ -46,13 +46,8 @@ réglages du serveur ne le reçoit pas.
 
 ## 4. Les droits `sudo` du compte de déploiement
 
-Le job lance `sudo <chemin>/scotty.microservice migrate`. Si les droits `sudo` du compte de
-déploiement sont limités à une liste de commandes, y ajouter, pour la prod et pour dev :
-
-```
-<DEPLOY_BASE_PATH>/scotty.microservice/scotty.microservice migrate
-<DEPLOY_BASE_PATH>-dev/scotty.microservice/scotty.microservice migrate
-```
+Le job lance `sudo /usr/local/sbin/deploy-webmail <prod|dev> migrate`, qui exécute la migration sous le
+compte du service. Mise en place : [`deploy-least-privilege.md`](deploy-least-privilege.md).
 
 ## 5. Après le déploiement
 
